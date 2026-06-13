@@ -15,10 +15,10 @@ interface HeroProps {
 
 export function Hero({ wallet, stats, onCreate, onBrowse }: HeroProps) {
   const figures = [
-    { k: 'Listings', v: stats ? stats.listings : '—' },
-    { k: 'Open', v: stats ? stats.open : '—' },
-    { k: 'Offers brokered', v: stats ? stats.offers : '—' },
-    { k: 'Deals settled', v: stats ? stats.deals : '—' },
+    { k: 'Listings', v: stats ? stats.listings : '-' },
+    { k: 'Open', v: stats ? stats.open : '-' },
+    { k: 'Offers brokered', v: stats ? stats.offers : '-' },
+    { k: 'Deals settled', v: stats ? stats.deals : '-' },
   ];
 
   return (

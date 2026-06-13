@@ -86,7 +86,7 @@ export function ListingCard({
           <Figure
             label="Best offer"
             value={
-              listing.best_offer_atto !== '0' ? `${fromAtto(listing.best_offer_atto)} GEN` : '—'
+              listing.best_offer_atto !== '0' ? `${fromAtto(listing.best_offer_atto)} GEN` : '-'
             }
             border
           />
